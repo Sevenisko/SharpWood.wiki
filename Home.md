@@ -3,4 +3,8 @@
 This wiki is used primarly as the documentation for SharpWood.
 
 Contents:
-* API Reference
+* Core functions
+* Core events
+* Server functions
+* Server events
+* Class/Struct references
